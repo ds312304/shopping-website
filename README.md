@@ -6,6 +6,16 @@ A five-screen shopping flow (listing → bag → coupons → checkout → succes
 
 https://shopping-website-zeta-one.vercel.app
 
+## Screenshots
+
+| Listing | Bag |
+| --- | --- |
+| ![Listing](docs/screenshots/Product-listing.png) | ![Bag](docs/screenshots/bag.png) |
+
+| Coupons | Checkout |
+| --- | --- |
+| ![Coupons](docs/screenshots/coupons.png) | ![Checkout](docs/screenshots/Checkout-and-Payment.png) |
+
 ## Stack
 
 - React 18 + Vite
