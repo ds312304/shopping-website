@@ -10,11 +10,11 @@ https://shopping-website-zeta-one.vercel.app
 
 | Listing | Bag |
 | --- | --- |
-| ![Listing](docs/screenshots/Product-listing.png) | ![Bag](docs/screenshots/bag.png) |
+| ![Listing](docs/screenshots/Product-listing.png) | ![Bag](docs/screenshots/Bag.png) |
 
 | Coupons | Checkout |
 | --- | --- |
-| ![Coupons](docs/screenshots/coupons.png) | ![Checkout](docs/screenshots/Checkout-and-Payment.png) |
+| ![Coupons](docs/screenshots/Coupons.png) | ![Checkout](docs/screenshots/Checkout-and-Payment.png) |
 
 ## Stack
 
