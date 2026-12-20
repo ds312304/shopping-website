@@ -14,7 +14,7 @@ https://shopping-website-zeta-one.vercel.app
 
 | Coupons | Checkout |
 | --- | --- |
-| ![Coupons](docs/screenshots/Coupons.png) | ![Checkout](docs/screenshots/Checkout-and-Payment.png) |
+| ![Coupons](docs/screenshots/Coupons.png) | ![Checkout](docs/screenshots/Checkout-and-payment.png) |
 
 ## Stack
 
