@@ -69,7 +69,7 @@ function reducer(s, a) {
     case 'CLEAR_BAG':
       return { ...s, bag: [], coupon: null };
     case 'ORDER':
-      return { ...s, order: a.order, lastMethod: a.method };
+      return { ...s, bag: [], order: a.order, lastMethod: a.method };
     default:
       return s;
   }
