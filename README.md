@@ -2,6 +2,10 @@
 
 A five-screen shopping flow (listing → bag → coupons → checkout → success) for a fictional Mumbai taxi-themed merch store. Built for the Quickeee engineering assignment.
 
+## Live demo
+
+https://shopping-website-zeta-one.vercel.app
+
 ## Stack
 
 - React 18 + Vite
